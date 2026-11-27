@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>استخراج فورم المحاضرات</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ayah.css">
+
+</head>
+<body>
+<header class="bsm">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</header>
+<div class="qt"><small>قال شيخ الإسلام ابن تيمية رحمه الله:</small><p>«إن الله ينصر الدولة العادلة وإن كانت كافرة، ولا ينصر الدولة الظالمة وإن كانت مؤمنة»</p></div>
+<main id="lock" class="card">
+  <h1>استخراج فورم المحاضرات</h1>
+  <p id="lockT">أدخل كلمة السر</p>
+  <input type="password" id="pw" autocomplete="off">
+  <button class="p" id="pwGo" style="width:100%">دخول</button>
+  <div id="lockM" class="msg e hide"></div>
+</main>
+
+<main id="app" class="hide">
+  <h1>استخراج فورم المحاضرات</h1>
+  <section id="ayah" aria-label="آية اليوم"><div class="ay-h">آية اليوم</div><p class="ay-t" id="ayT"></p><div class="ay-f"><span id="ayR"></span><button type="button" id="ayB">آية أخرى</button></div></section>
+  <section class="card">
+    <div id="drop" tabindex="0">اسحب الصور هنا أو الصقها (Ctrl+V) أو اضغط للاختيار<br><small>تتوزع بالترتيب: بطاقة أمامي ← خلفي ← رخصة أمامي ← خلفي ← الصورة الشخصية</small></div>
+    <input type="file" id="multi" accept="image/*" multiple class="hide">
+    <div class="slots" id="slots"></div>
+  </section>
+  <section class="card">
+    <h2>الزون (اختياري)</h2>
+    <input type="text" id="zone" list="zl" placeholder="مثال: مصر الجديدة" autocomplete="off">
+    <datalist id="zl"></datalist>
+    <h2 style="margin-top:10px">نوع التعيين</h2>
+    <div class="act seg"><button id="htN" class="p">جديد</button><button id="htR">إعادة تعيين</button></div>
+    <div class="act"><button class="p" id="go" disabled>استخراج البيانات</button><button id="stop" class="hide">إيقاف</button></div>
+    <div id="status" class="msg i hide"></div>
+  </section>
+  <section class="card hide" id="res">
+    <h2>الفورم</h2>
+    <textarea id="out" spellcheck="false"></textarea>
+    <div class="act"><button class="p" id="copy">نسخ الفورم</button><button id="clear">مسح البيانات</button></div>
+    <div id="notes" style="margin-top:10px"></div>
+  </section>
+  <section class="card hide" id="gl">
+    <h2>فورم المحاضرات (Google Forms)</h2>
+    <p class="msg i">راجع القيم وعدّلها. الزر يفتح الفورم معبّأ، وأنت تضغط «إرسال» داخل Google. رسالة التأكيد التي تظهر لك هناك هي التأكيد الفعلي للاستلام.</p>
+    <div class="fg" id="glF"></div>
+    <div id="glM" style="margin-top:8px"></div>
+    <div class="act"><button class="p" id="glGo">تعبئة وإرسال فورم المحاضرات</button><button id="glCp">نسخ الرابط</button></div>
+  </section>
+  <section class="card hide" id="gf">
+    <h2>تعبئة فورم الشركة (Google Forms)</h2>
+    <p class="msg i">راجع القيم وعدّلها، ثم افتح الفورم. الصور لا يمكن تعبئتها برابط، لذلك نزّلها من القائمة أدناه وارفعها بنفسك. لن يُرسل أي شيء إلا بضغطك أنت على «إرسال» داخل Google.</p>
+    <div class="fg" id="gfF"></div>
+    <div id="gfM" style="margin-top:8px"></div>
+    <div class="act"><button class="p" id="gfGo">تعبئة فورم الشركة</button><button id="gfCp">نسخ الرابط</button><button id="gfAll">تنزيل كل الصور (لسكربت الرفع)</button></div>
+    <h2 style="margin-top:14px">صور الرفع (حمّل ثم ارفع في الخانة المقابلة)</h2>
+    <div id="gfP"></div>
+  </section>
+  <div class="act"><button id="clear2">مسح البيانات</button></div>
+</main>
+
+<script src="app.js"></script>
+<script src="ayah.js"></script>
+</body>
+</html>
